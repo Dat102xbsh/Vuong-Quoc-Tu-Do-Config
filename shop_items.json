@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "id": "sword_mythic_01",
+      "name": "Kiếm Thần Thoại",
+      "cost": {
+        "vang": 50,
+        "da": 5
+      },
+      "grant": {
+        "kind": "sword",
+        "count": 1,
+        "level": 5
+      }
+    },
+    {
+      "id": "pack_food_large",
+      "name": "Gói lương thực lớn",
+      "cost": {
+        "vang": 20
+      },
+      "grant": {
+        "kind": "wheat",
+        "count": 200,
+        "level": 1
+      }
+    }
+  ]
+}

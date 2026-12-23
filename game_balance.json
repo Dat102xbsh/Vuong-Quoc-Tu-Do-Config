@@ -1,0 +1,19 @@
+{
+  "announcement": "Chào mừng đến Vương Quốc Tự Do!",
+  "giftcodes": {
+    "TANTHU2026": {
+      "rewards": {
+        "vang": 100,
+        "go": 50
+      }
+    }
+  },
+  "balance_multipliers": {
+    "production": 1.0,
+    "recruit_cost": 1.0,
+    "enemy_hp": 1.0,
+    "enemy_arrow": 1.0,
+    "xp": 1.0,
+    "king_attack": 1.0
+  }
+}
